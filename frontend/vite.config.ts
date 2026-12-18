@@ -33,7 +33,7 @@ export default defineConfig({
       mcpUrl: "https://cypher-mcp.fastmcp.app/mcp",
       toolPrefix: "cypher",
       source: "https://github.com/lonniev/cypher-mcp",
-      registryName: "io.github.lonniev/cypher-mcp",
+      registryName: "com.tollbooth-dpyc/cypher-mcp",
       body: "agent-guide.md",
     }),
   ],
