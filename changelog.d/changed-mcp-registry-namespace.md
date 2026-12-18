@@ -1,0 +1,1 @@
+- Official MCP Registry name is now `com.tollbooth-dpyc/cypher-mcp`.

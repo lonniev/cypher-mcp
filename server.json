@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.lonniev/cypher-mcp",
+  "name": "com.tollbooth-dpyc/cypher-mcp",
   "title": "Cypher",
   "description": "Monetized graph answers via named Cypher queries — a Tollbooth DPYC™ Operator",
   "websiteUrl": "https://cypher.tollbooth-dpyc.com",
