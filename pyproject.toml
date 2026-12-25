@@ -18,7 +18,7 @@ dependencies = [
     "pydantic-settings>=2.0.0",
     "python-dotenv>=1.0.0",
     "neo4j>=5.0",
-    "tollbooth-dpyc[nostr,telemetry]==0.144.0",
+    "tollbooth-dpyc[nostr,telemetry]==0.145.0",
 ]
 
 [project.optional-dependencies]
